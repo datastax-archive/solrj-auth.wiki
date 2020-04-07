@@ -1,1 +1,1 @@
-Welcome to the solrj-auth wiki! __BY: MOHAMMED ISRAIL__
+Welcome to the solrj-auth wiki!
